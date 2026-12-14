@@ -1,0 +1,20 @@
+Data, codebook and figures licence
+==================================
+
+The files in these folders of this repository are licensed under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0):
+
+- synthetic/data/ and synthetic/outputs/: the synthetic survey workbooks, the codebook, and the
+  tables and figures produced from them;
+- real/data/ and real/outputs/: the de-identified coding workbooks (participant responses
+  removed) and the reliability tables produced from them.
+
+Copyright (c) 2026 Commonwealth Scientific and Industrial Research Organisation (CSIRO)
+
+You are free to share and adapt this material for any purpose, provided you give
+appropriate credit, provide a link to the licence, and indicate if changes were made.
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The source code (the Jupyter notebooks) is licensed separately under the MIT License;
+see the `LICENSE` file.

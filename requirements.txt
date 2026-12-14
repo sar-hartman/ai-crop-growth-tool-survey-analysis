@@ -1,0 +1,13 @@
+# Tested with Python 3.11.9.
+# Versions are pinned to those used to produce the files in outputs/.
+numpy==2.4.2
+pandas==3.0.1
+matplotlib==3.11.2
+seaborn==0.13.2
+openpyxl==3.1.5
+scikit-learn==1.9.1
+pillow==13.0.0
+ipykernel==7.4.0
+
+# Notebook interface only; it does not affect the outputs, so it is not pinned.
+jupyterlab>=4.0
